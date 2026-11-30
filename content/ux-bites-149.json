@@ -1,0 +1,74 @@
+{
+  "source": "UX Bites",
+  "sender": "peter@builtformars.com",
+  "issue": 149,
+  "date": "2026-11-30",
+  "emailReceivedAt": "2026-11-30T16:27:23+08:00",
+  "editionWeek": "2026-11-30",
+  "subject": "UX Bites #149 — Claude, Amazon & TikTok",
+  "titleZh": "把下一步放进当前情境，也让自动化的范围可见",
+  "summaryZh": "Claude、Amazon、Dice、Argos 与 TikTok 的五个交互案例。",
+  "cases": [
+    {
+      "order": 1,
+      "brand": "Claude",
+      "categoryZh": "设置定位",
+      "titleZh": "从对话跳到设置，直接亮出要改的那一项",
+      "bodyZh": "Claude 从对话引导用户进入设置时，会短暂高亮相关区域，帮助用户把刚才的提示和具体开关对应起来。",
+      "insightZh": "跨页面引导要落到具体位置，别把寻找目标的工作留给用户。",
+      "image": "assets/ux-bites-149/01-claude-settings.jpg",
+      "imageAlt": "Claude 设置页短暂高亮与对话提示相关的选项",
+      "imageKind": "publisher-original",
+      "sourceUrl": "https://builtformars.com/ux-bites/highlighting-a-particular-setting"
+    },
+    {
+      "order": 2,
+      "brand": "Amazon",
+      "categoryZh": "情境化购买",
+      "titleZh": "把“立即购买”换成“加入明天的配送”",
+      "bodyZh": "当用户已有明天送达的订单，Amazon 会把购买按钮改为加入这次配送，并在下单后确认新商品将随即将到来的配送送达。",
+      "insightZh": "把动作名称写成当前情境下的结果，同时明确送达承诺和订单状态。",
+      "image": "assets/ux-bites-149/02-amazon-delivery.jpg",
+      "imageAlt": "Amazon 的加入明天配送按钮与加入成功确认",
+      "imageKind": "publisher-original",
+      "sourceUrl": "https://builtformars.com/ux-bites/add-to-tomorrows-delivery"
+    },
+    {
+      "order": 3,
+      "brand": "Dice",
+      "categoryZh": "通知权限",
+      "titleZh": "加入候补时，只开启这一场的提醒",
+      "bodyZh": "Dice 在用户加入活动候补名单时，说明有票会通知、购买窗口有限，并提供仅开启该活动通知的入口。",
+      "insightZh": "把通知请求绑定到用户刚表达的需求，并说明范围与时效。",
+      "image": "assets/ux-bites-149/03-dice-waitlist.jpg",
+      "imageAlt": "Dice 活动候补入口与仅接收该活动通知的说明",
+      "imageKind": "publisher-original",
+      "sourceUrl": "https://builtformars.com/ux-bites/dices-wait-list"
+    },
+    {
+      "order": 4,
+      "brand": "Argos",
+      "categoryZh": "儿童浏览",
+      "titleZh": "孩子先逛和收藏，再把愿望单交给家长",
+      "bodyZh": "Argos 的儿童模式简化商品浏览，界面围绕图片与收藏展开。孩子可以挑选喜欢的玩具、建立愿望单，再与家人分享。",
+      "insightZh": "按角色拆分探索与购买，让儿童表达偏好，也让家长保留购买决定。",
+      "image": "assets/ux-bites-149/04-argos-kids.jpg",
+      "imageAlt": "Argos 儿童模式说明、图片浏览和愿望单入口",
+      "imageKind": "publisher-original",
+      "sourceUrl": "https://builtformars.com/ux-bites/argos-kids-mode"
+    },
+    {
+      "order": 5,
+      "brand": "TikTok",
+      "categoryZh": "内容过滤",
+      "titleZh": "屏蔽一个词，也能检查相近词",
+      "bodyZh": "TikTok 添加屏蔽词时提供智能过滤，将相近词和变体纳入范围，并允许用户查看这些词。",
+      "insightZh": "扩展用户规则时把范围展示出来，让自动化的边界可以检查。",
+      "image": "assets/ux-bites-149/05-tiktok-keywords.jpg",
+      "imageAlt": "TikTok 屏蔽词智能过滤开关与相近词列表",
+      "imageKind": "publisher-original",
+      "sourceUrl": "https://builtformars.com/ux-bites/banned-words"
+    }
+  ],
+  "rightsNote": "案例图片来自 Built for Mars 本期邮件对收件人公开可见的正文，版权归原作者及相关产品所有；仅作来源注明的设计研究，不包含 BFM+ 锁定内容。"
+}

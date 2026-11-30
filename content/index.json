@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-16T01:02:08Z",
+  "updatedAt": "2026-11-30T10:34:05.868545Z",
   "sources": [
     {
       "id": "ux-bites",
@@ -34,6 +34,14 @@
     }
   ],
   "issues": [
+    {
+      "issue": 149,
+      "date": "2026-11-30",
+      "title": "把下一步放进当前情境，也让自动化的范围可见",
+      "slug": "ux-bites-149",
+      "caseCount": 5,
+      "editionWeek": "2026-11-30"
+    },
     {
       "issue": 146,
       "date": "2026-11-09",

@@ -1,0 +1,80 @@
+{
+  "source": "Nielsen Norman Group",
+  "items": [
+    {
+      "date": "2026-11-24",
+      "emailReceivedAt": "2026-11-24T02:29:43+08:00",
+      "publishedAt": "2026-11-20",
+      "editionWeek": "2026-11-30",
+      "subject": "Can AI Generate Good Designs? | Qualitative User-Research Methods",
+      "topic": "AI 与设计研究",
+      "title": "给 AI 整理过的研究结论，比直接堆原始评论更有效",
+      "summary": "NN/g 在航班改签和电商结账两项设计任务中，对比原始评论与研究员整理的发现、建议；后者生成的设计更符合评估标准。",
+      "insight": "给出经过判断的研究结论，也保留结论适用的边界。",
+      "author": "Megan Chan、Rachel Banawa",
+      "sourceUrl": "https://www.nngroup.com/articles/raw-data-vs-synthesized-data/",
+      "chapters": [
+        {
+          "label": "研究设置",
+          "title": "用相同任务比较两种资料",
+          "summary": "同一批用户评论分别以原始数据、研究发现与建议输入 AI，提示和设计系统保持一致。"
+        },
+        {
+          "label": "研究结果",
+          "title": "整理后的资料表现更好",
+          "summary": "人工评分中，整理组满足 77.9% 的标准，原始组为 69.5%；两项任务的提升幅度不同。"
+        },
+        {
+          "label": "解释证据",
+          "title": "评论本身不是设计决定",
+          "summary": "用户表达可能冲突；研究员需解释原因、权衡约束，再形成可执行建议。"
+        },
+        {
+          "label": "应用边界",
+          "title": "别把有限实验推广到所有任务",
+          "summary": "实验任务常见、数据较小且干净，也未拆分发现与建议各自的作用；团队仍需验证。"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "emailReceivedAt": "2026-11-24T02:29:43+08:00",
+      "publishedAt": "2026-11-20",
+      "editionWeek": "2026-11-30",
+      "subject": "Can AI Generate Good Designs? | Qualitative User-Research Methods",
+      "topic": "定性研究",
+      "title": "先明确要回答的问题，再选择定性研究方法",
+      "summary": "可用性测试、访谈、实地研究和日记研究关注不同证据。方法应由研究问题决定，不能把受访者的描述等同于真实操作。",
+      "insight": "先写清需要理解的行为与情境，再安排研究形式。",
+      "author": "Maria Rosala",
+      "sourceUrl": "https://www.nngroup.com/articles/qual-research-methods/",
+      "chapters": [
+        {
+          "label": "问题先行",
+          "title": "评估设计，还是探索经历",
+          "summary": "前者通常用可用性测试；后者可选访谈、实地或日记研究。定性研究重点理解原因与过程。"
+        },
+        {
+          "label": "可用性测试",
+          "title": "观察真实任务中的困难",
+          "summary": "让代表性用户尝试任务并表达想法，避免引导；用小轮次研究持续改进设计。"
+        },
+        {
+          "label": "用户访谈",
+          "title": "追问具体经历",
+          "summary": "用开放问题了解过去事件和需求；自述存在偏差，不能代替行为观察。"
+        },
+        {
+          "label": "实地研究",
+          "title": "到真实环境里理解工作",
+          "summary": "观察工具、协作与变通做法；情境访谈结合操作和追问，并与参与者核对理解。"
+        },
+        {
+          "label": "日记研究",
+          "title": "记录跨时间的体验",
+          "summary": "让参与者在事件附近记录经历，安排跟进并考虑遗漏；各方法都需合适招募与系统分析。"
+        }
+      ]
+    }
+  ]
+}
