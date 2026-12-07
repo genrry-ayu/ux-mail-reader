@@ -1,0 +1,74 @@
+{
+  "source": "UX Bites",
+  "sender": "peter@builtformars.com",
+  "issue": 150,
+  "date": "2026-12-07",
+  "emailReceivedAt": "2026-12-07T18:28:37+08:00",
+  "editionWeek": "2026-12-07",
+  "subject": "UX Bites #150 — The Spotify Wrapped Special",
+  "titleZh": "让年度回顾值得停留：Spotify Wrapped 的五个交互细节",
+  "summaryZh": "从卡包揭晓、参与人数到里程碑、歌曲背景与歌手回应。",
+  "cases": [
+    {
+      "order": 1,
+      "brand": "Spotify",
+      "categoryZh": "揭晓交互",
+      "titleZh": "撕开卡包，再揭晓最常听的歌手",
+      "bodyZh": "Wrapped 把前五名歌手做成卡包：用户先滑动撕开包装，再看到结果，让连续翻页中出现一次需要参与的动作。",
+      "insightZh": "在值得停留的内容前安排有意义的动作，但别让仪式妨碍快速查看。",
+      "image": "assets/ux-bites-150/01-trading-cards.jpg",
+      "imageAlt": "Spotify Wrapped 滑动撕开前五名歌手卡包的前后状态",
+      "imageKind": "publisher-original",
+      "sourceUrl": "https://builtformars.com/ux-bites/spotifys-trading-cards"
+    },
+    {
+      "order": 2,
+      "brand": "Spotify",
+      "categoryZh": "社会认同",
+      "titleZh": "把正在参与的人数放到开场",
+      "bodyZh": "Wrapped 展示已有多少人打开年度回顾。邮件将早期的小数字解读为分享话题，将后期的大数字解读为社会认同线索。",
+      "insightZh": "同一个人数指标在不同阶段传达的含义不同，文案要跟着情境走。",
+      "image": "assets/ux-bites-150/02-social-proof.jpg",
+      "imageAlt": "Spotify Wrapped 开场展示已经打开年度回顾的人数",
+      "imageKind": "publisher-original",
+      "sourceUrl": "https://builtformars.com/ux-bites/growing-social-proof"
+    },
+    {
+      "order": 3,
+      "brand": "Spotify",
+      "categoryZh": "信息节奏",
+      "titleZh": "增长的数字，在里程碑处停一下",
+      "bodyZh": "听歌时长的数字向上增长时，会在 1,000、5,000、10,000 等节点暂停，让用户有机会注意到这些阶段，而不是只看到最终总数。",
+      "insightZh": "数字动画的节奏应帮助理解，把停顿留给有意义的节点。",
+      "image": "assets/ux-bites-150/03-milestones.jpg",
+      "imageAlt": "Spotify 听歌分钟数递增，并在一万分钟处暂停突出显示",
+      "imageKind": "publisher-original",
+      "sourceUrl": "https://builtformars.com/ux-bites/a-ticking-number-with-milestones"
+    },
+    {
+      "order": 4,
+      "brand": "Spotify",
+      "categoryZh": "个性化说明",
+      "titleZh": "给歌单里的每首歌补一句个人背景",
+      "bodyZh": "年度歌单在歌曲旁补充个人听歌信息，例如第一次播放日期、某天的重复播放次数，或这首歌去年也曾入选。",
+      "insightZh": "把行为数据贴近对应内容，让用户看懂它与自己的关系。",
+      "image": "assets/ux-bites-150/04-context.jpg",
+      "imageAlt": "Spotify 年度歌单在歌曲下显示首次播放日期、重复收听和往年入选信息",
+      "imageKind": "publisher-original",
+      "sourceUrl": "https://builtformars.com/ux-bites/contextualising-your-picks"
+    },
+    {
+      "order": 5,
+      "brand": "Spotify",
+      "categoryZh": "情感回馈",
+      "titleZh": "用喜欢的歌手，回应这一年的收听",
+      "bodyZh": "Wrapped 可能插入用户喜爱歌手的感谢视频，把年度统计连接到听众与创作者的关系。邮件配图是早年示例，并说明这一做法仍在使用。",
+      "insightZh": "个性化回馈要与用户投入有关，避免把普通宣传包装成专属回应。",
+      "image": "assets/ux-bites-150/05-artist-video.jpg",
+      "imageAlt": "Spotify Wrapped 在过渡提示后展示歌手面向听众的感谢视频",
+      "imageKind": "publisher-original",
+      "sourceUrl": "https://builtformars.com/ux-bites/spotify-wrappeds-video-messages"
+    }
+  ],
+  "rightsNote": "案例原图来自 Built for Mars 本期邮件可见正文，版权归原作者及相关产品所有；仅作注明来源的设计研究，不包含付费锁定内容。"
+}

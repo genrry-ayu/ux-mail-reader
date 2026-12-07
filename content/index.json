@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T10:34:05.868545Z",
+  "updatedAt": "2026-12-07T10:36:58.102901Z",
   "sources": [
     {
       "id": "ux-bites",
@@ -34,6 +34,14 @@
     }
   ],
   "issues": [
+    {
+      "issue": 150,
+      "date": "2026-12-07",
+      "title": "让年度回顾值得停留：Spotify Wrapped 的五个交互细节",
+      "slug": "ux-bites-150",
+      "caseCount": 5,
+      "editionWeek": "2026-12-07"
+    },
     {
       "issue": 149,
       "date": "2026-11-30",

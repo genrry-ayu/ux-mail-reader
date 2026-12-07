@@ -3,6 +3,46 @@
   "sender": "alertbox@nngroup.com",
   "items": [
     {
+      "date": "2026-12-01",
+      "emailReceivedAt": "2026-12-01T02:31:14+08:00",
+      "publishedAt": "2026-11-27",
+      "editionWeek": "2026-12-07",
+      "subject": "Usability Testing 101 | Humanizing Your Brand Voice",
+      "topic": "可用性测试",
+      "title": "让真实用户做真实任务，才能发现设计里的问题",
+      "summary": "可用性测试通过观察用户操作发现障碍。专业经验或 AI 生成的设计，都需要放回真实任务中检验。",
+      "insight": "先观察哪里卡住，再把发现转成下一轮改进。",
+      "author": "Kate Moran、Maria Rosala",
+      "sourceUrl": "https://www.nngroup.com/articles/usability-testing-101/",
+      "chapters": [
+        {
+          "label": "研究目的",
+          "title": "从实际操作中发现问题",
+          "summary": "同一模式会随情境和用户预期产生不同效果，不能仅凭设计经验预测。"
+        },
+        {
+          "label": "测试要素",
+          "title": "让任务真实，让引导中立",
+          "summary": "准备设计、任务和代表性参与者；主持人观察与追问，避免提示答案，并考虑无障碍需求。"
+        },
+        {
+          "label": "方法选择",
+          "title": "区分发现问题与测量表现",
+          "summary": "定性研究理解困难，定量研究比较成功率与耗时；远程测试可选有主持或无主持。"
+        },
+        {
+          "label": "AI 辅助",
+          "title": "加快整理，也要回看原始证据",
+          "summary": "AI 可转录、找片段和辅助分析；研究员仍需核查解释，AI 主持目前更适合简单研究。"
+        },
+        {
+          "label": "成本与迭代",
+          "title": "从一次小规模测试开始",
+          "summary": "已有招募条件和技能时，可用三天规划、测试、分析；单一用户群的常规定性研究可从五人起步。"
+        }
+      ]
+    },
+    {
       "date": "2026-11-24",
       "emailReceivedAt": "2026-11-24T02:29:43+08:00",
       "publishedAt": "2026-11-20",
